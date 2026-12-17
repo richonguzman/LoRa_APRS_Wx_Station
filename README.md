@@ -1,4 +1,4 @@
-# CA2RXU LoRa APRS Wx Station
+# CE2RXU LoRa APRS Wx Station
 
 This firmware is for using ESP32 based boards with LoRa Modules to send Wx Data into APRS by adding Temperature, Pressure, Humidity, Luminance, Rain, Wind Speed and Direction sensor.
 
@@ -38,4 +38,4 @@ Some code from _Patrick TK5EP_ with his great repository https://github.com/tk5e
 
 ____________________________________________________
 
-# Hope You Enjoy this, 73 !!  CA2RXU , Valparaiso, Chile
+# Hope You Enjoy this, 73 !!  CE2RXU , Valparaiso, Chile
