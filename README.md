@@ -2,6 +2,8 @@
 
 This firmware is for using ESP32 based boards with LoRa Modules to send Wx Data into APRS by adding Temperature, Pressure, Humidity, Luminance, Rain, Wind Speed and Direction sensor.
 
+The firmware is currently built for the **TTGO LoRa32 V2.1** board (SX1278 LoRa module).
+
 ____________________________________________________
 
 ## You can support this project to continue to grow:
@@ -29,8 +31,16 @@ ____________________________________________________
 ____________________________________________________
 ## Timeline (Versions):
 
+- 2026-12-17 Callsign update to CE2RXU, file headers added and license changed to GPLv3.
+- 2026-10-05 Libraries and platform updated (espressif32 6.12.0, RadioLib 7.6.0, ArduinoJson 7.4.3). LoRa output power is now limited to the valid range of the radio chip, and a message is printed on the serial monitor when it is adjusted.
 - 2024.09.20 Packet Length Fix and minor bugs correction.
 - 2024.08.19 Start as _Alpha_.
+
+____________________________________________________
+
+## License
+
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
 
 ____________________________________________________
 

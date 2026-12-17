@@ -48,7 +48,7 @@ ________________________________________________________________________________
 #include "utils.h"
 
 
-String          versionDate = "2024.09.20";
+String          versionDate = "2026-12-17";
 Configuration   Config;
 HardwareSerial  rs485Serial(1);
 
